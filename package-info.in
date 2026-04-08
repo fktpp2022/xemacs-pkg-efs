@@ -1,0 +1,19 @@
+(efs
+  (standards-version 1.0
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution stable
+   priority medium
+   category CATEGORY
+   dump nil
+   description "Treat files on remote systems the same as local files."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (efs)
+   requires (REQUIRES)
+   type regular
+))
